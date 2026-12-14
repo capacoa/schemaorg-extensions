@@ -209,11 +209,7 @@ JSON:
       }
     ],
     "inLanguage": "fr",
-    "performedIn": {
-      "@type": "Role",
-      "roleName": "World premiere",
-      "sameAs": "http://www.wikidata.org/entity/Q2500107",
-      "performedIn": "http://kg.artsdata.ca/resource/K23-3649"
+    "firstPerformance": "http://kg.artsdata.ca/resource/K23-3649"
     }
   },
   {
