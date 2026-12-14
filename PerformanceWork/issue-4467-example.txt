@@ -2,7 +2,7 @@ TYPES: #eg-4467a PerformanceWork
 
 PRE-MARKUP:
 
-Example of a PerformanceWork with genres represented as nested DefinedTerm objects.
+Example of a <code>PerformanceWork</code> with genres represented as nested <code>DefinedTerm</code> objects.
 
 MICRODATA:
 
@@ -67,7 +67,7 @@ TYPES: #eg-4467b PerformanceWork
 
 PRE-MARKUP:
 
-Example of a PerformanceWork with contributor roles, along with a PerformingArtsEvent that performs this work.
+Example of a <code>PerformanceWork</code> with contributor roles, along with a PerformingArtsEvent that performs this work.
 
 MICRODATA:
 
@@ -173,7 +173,7 @@ TYPES: #eg-4467c PerformanceWork
 
 PRE-MARKUP:
 
-Example of a PerformanceWork linked to a few of its performances.
+Example of a <code>PerformanceWork</code> linked to a few of its performances using the <code>performedIn</code> property.
 
 Note: For concision's sake, performance location addresses were omitted. 
 
@@ -233,7 +233,7 @@ TYPES: #eg-4467d PerformanceWork
 
 PRE-MARKUP:
 
-Example of a PerformanceWork linked to its premiere performance.
+Example of a <code>PerformanceWork</code> linked to its premiere performance, using the <code>firstPerformance</code> property.
 
 Note: For concision's sake, contributor roles are omitted and some property values are represented as URIs to avoid excessive nesting.
 
@@ -303,7 +303,7 @@ TYPES: #eg-4467e PerformanceWork
 
 PRE-MARKUP:
 
-Example of a PerformanceWork based on another work (e.g. Pina Bausch's 'The Rite of Spring' based on Igor Stravinsky's ballet 'The Rite of Spring').
+Example of a <code>PerformanceWork</code> based on another work (e.g. Pina Bausch's 'The Rite of Spring' based on Igor Stravinsky's ballet 'The Rite of Spring').
 
 Note: For concision's sake, contributor roles are omitted.
 
