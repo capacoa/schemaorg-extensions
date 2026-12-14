@@ -162,7 +162,9 @@ JSON:
       "name": "Amrita Hepi",
       "sameAs": "http://www.wikidata.org/entity/Q134599760"
     },
-    "workPerformed": "https://nac-cna.ca/event/38366#PerformanceWork"
+    "workPerformed": {
+      "@id": "https://nac-cna.ca/event/38366#PerformanceWork"
+    }
   }
 ]
 </script>
@@ -171,9 +173,9 @@ TYPES: #eg-4467c PerformanceWork
 
 PRE-MARKUP:
 
-Example of a PerformanceWork linked to a few its performances.
+Example of a PerformanceWork linked to a few of its performances.
 
-Note: For concision's sake, performance location addresses were ommitted. 
+Note: For concision's sake, performance location addresses were omitted. 
 
 MICRODATA:
 
@@ -194,7 +196,7 @@ JSON:
   "url": "https://nac-cna.ca/en/creationfund/project/surveillee-et-punie",
   "performedIn": [
     {
-      "@type": "PerformingArtEvent",
+      "@type": "PerformingArtsEvent",
       "location": {
         "@type": "Place",
         "name": "Teatro do SESI",
@@ -204,7 +206,7 @@ JSON:
       "endDate": "2026-03-15"
     },
     {
-      "@type": "PerformingArtEvent",
+      "@type": "PerformingArtsEvent",
       "location": {
         "@type": "Place",
         "name": "Theater und Orchester Heidelberg",
@@ -214,7 +216,7 @@ JSON:
       "endDate": "2026-05-03"
     },
     {
-      "@type": "PerformingArtEvent",
+      "@type": "PerformingArtsEvent",
       "location": {
         "@type": "Place",
         "name": "Kampnagel",
@@ -269,7 +271,8 @@ JSON:
       }
     ],
     "inLanguage": "fr",
-    "firstPerformance": "http://kg.artsdata.ca/resource/K23-3649"
+    "firstPerformance": {
+      "@id": "http://kg.artsdata.ca/resource/K23-3649"
     }
   },
   {
