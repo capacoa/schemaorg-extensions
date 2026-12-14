@@ -171,6 +171,66 @@ TYPES: #eg-4467c PerformanceWork
 
 PRE-MARKUP:
 
+Example of a PerformanceWork linked to a few its performances.
+
+Note: For concision's sake, performance location addresses were ommitted. 
+
+MICRODATA:
+
+n/a
+
+RDFA:
+
+n/a
+
+JSON:
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PerformanceWork",
+  "name": "Surveillée et punie",
+  "description": "What is the meaning of freedom of expression when it turns into violence?",
+  "url": "https://nac-cna.ca/en/creationfund/project/surveillee-et-punie",
+  "performedIn": [
+    {
+      "@type": "PerformingArtEvent",
+      "location": {
+        "@type": "Place",
+        "name": "Teatro do SESI",
+        "sameAs": "http://www.wikidata.org/entity/Q7691943"
+      },
+      "startDate": "2026-03-13",
+      "endDate": "2026-03-15"
+    },
+    {
+      "@type": "PerformingArtEvent",
+      "location": {
+        "@type": "Place",
+        "name": "Theater und Orchester Heidelberg",
+        "sameAs": "http://www.wikidata.org/entity/Q2415680"
+      },
+      "startDate": "2026-05-03",
+      "endDate": "2026-05-03"
+    },
+    {
+      "@type": "PerformingArtEvent",
+      "location": {
+        "@type": "Place",
+        "name": "Kampnagel",
+        "sameAs": "http://www.wikidata.org/entity/Q119085256"
+      },
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11"
+    }
+  ]
+}
+</script>
+
+TYPES: #eg-4467d PerformanceWork
+
+PRE-MARKUP:
+
 Example of a PerformanceWork linked to its premiere performance.
 
 Note: For concision's sake, contributor roles are omitted and some property values are represented as URIs to avoid excessive nesting.
@@ -236,7 +296,7 @@ JSON:
 ]
 </script>
 
-TYPES: #eg-4467d PerformanceWork
+TYPES: #eg-4467e PerformanceWork
 
 PRE-MARKUP:
 
