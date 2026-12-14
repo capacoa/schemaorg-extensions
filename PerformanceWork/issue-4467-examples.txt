@@ -67,7 +67,7 @@ TYPES: #eg-4467b PerformanceWork
 
 PRE-MARKUP:
 
-Example of a <code>PerformanceWork</code> with contributor roles, along with a PerformingArtsEvent that performs this work.
+Example of a <code>PerformanceWork</code> with contributor roles, along with a <code>PerformingArtsEvent</code> that performs this work.
 
 MICRODATA:
 
@@ -175,7 +175,7 @@ PRE-MARKUP:
 
 Example of a <code>PerformanceWork</code> linked to a few of its performances using the <code>performedIn</code> property.
 
-Note: For concision's sake, performance location addresses were omitted. 
+Note: For concision's sake, performance location addresses were omitted.
 
 MICRODATA:
 
